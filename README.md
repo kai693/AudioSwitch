@@ -29,7 +29,7 @@ Windows 11 里换个输出设备要点三次：点音量 → 展开 → 选设�
 
 ## 下载与使用
 
-1. 从 [Releases](../../releases) 下载 `AudioSwitch-x.y.z.zip`，解压到任意目录
+1. 从 [Releases](https://github.com/kai693/AudioSwitch/releases/latest) 下载 `AudioSwitch-1.0.7.zip`，解压到任意目录
 2. 双击 `AudioSwitch.exe` —— 它在托盘里运行（Windows 11 默认把新图标收进右下角的 `^`，拖出来即可常驻）
 3. 直接按下面的键试试
 
