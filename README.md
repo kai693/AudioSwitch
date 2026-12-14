@@ -94,7 +94,7 @@ Q27G2S (NVIDIA High Definition Audio)
 
 Windows 没有公开的「设置默认音频端点」API。AudioSwitch 用的是系统自己（控制面板）在用的未公开接口 `IPolicyConfig::SetDefaultEndpoint`，一次把 Console / Multimedia / Communications 三个角色都设上，所以 Discord、游戏和系统提示音会一起跟随。
 
-这部分实现来自 [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)（同作者，GPL-3.0），已经在真机上跑了很久，连 GCC 在 `-Os` 下把虚调用优化掉导致崩溃的坑都有注释挡着。
+这部分实现取自 krisgfx 的开源项目 [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)（GPL-3.0），它已经在真机上跑了很久，连 GCC 在 `-Os` 下把虚调用优化掉导致崩溃的坑都有注释挡着。
 
 ---
 
@@ -157,4 +157,4 @@ docs/                   设计稿、计划、截图
 
 ## 许可
 
-[GPL-3.0](LICENSE)。音频层（`src/audio_mute.*`）与热键模型（`src/hotkey_model.h`）来自 [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)，同样以 GPL-3.0 发布。
+[GPL-3.0](LICENSE)。音频层（`src/audio_mute.*`）与热键模型（`src/hotkey_model.h`）取自 krisgfx 的 [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)（GPL-3.0），文件头部保留了出处说明。

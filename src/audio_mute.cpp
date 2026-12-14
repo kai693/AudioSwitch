@@ -1,5 +1,8 @@
 #include "audio_mute.h"
 
+// Taken from BatteryHub (https://github.com/krisgfx9/Wireless-Device-Battery-Monitor), GPL-3.0, by
+// krisgfx. Kept close to the original so it stays easy to diff against upstream.
+
 #include <windows.h>
 #include <cwchar>
 #include <initializer_list>

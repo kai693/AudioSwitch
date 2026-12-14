@@ -3,6 +3,9 @@
 // for the global mute hotkeys in main.cpp. Both default roles (eConsole and eCommunications) are set,
 // so apps that record or play on either one follow. Also watches the default microphone for the
 // tray microphone icon.
+//
+// Taken from BatteryHub (https://github.com/krisgfx9/Wireless-Device-Battery-Monitor), GPL-3.0, by
+// krisgfx. Kept close to the original so it stays easy to diff against upstream.
 #include <windows.h>
 
 #include <string>

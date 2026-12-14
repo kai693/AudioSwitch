@@ -3,6 +3,9 @@
 // bindings and a searchable catalog of shortcuts Windows and common apps already use. Header-only and free
 // of windows.h so tests/hotkey_model_test.cpp can check it on its own.
 //
+// Taken from BatteryHub (https://github.com/krisgfx9/Wireless-Device-Battery-Monitor), GPL-3.0, by
+// krisgfx. Kept close to the original so it stays easy to diff against upstream.
+//
 // Catalog sources: Microsoft's "Keyboard shortcuts in Windows" support page (Windows 11 and 10, read
 // November 2026) for the Windows entries; the app entries are the default shortcuts of those apps.
 #include <cstdlib>
